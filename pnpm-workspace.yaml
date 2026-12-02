@@ -30,7 +30,7 @@ catalog:
   tailwindcss: ^4.3.5
   tsx: ^4.23.15
   vite: ^7.3.8
-  zod: ^3.25.76
+  zod: ^4.6.6
 # ============================================================================
 # SECURITY: Minimum release age for npm packages (supply-chain attack defense)
 # ============================================================================
@@ -78,3 +78,5 @@ overrides:
   "@esbuild-kit/esm-loader": "npm:tsx@^4.21.0"
   esbuild: "0.28.1"
   postcss-selector-parser: "^6.1.6"
+  'workbox-build>glob': ^14.0.6
+  '@joshwooding/vite-plugin-react-docgen-typescript>glob': ^14.0.6
